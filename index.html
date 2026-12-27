@@ -18,7 +18,7 @@
   a { color: #58a6ff; text-decoration: none; }
   a:hover { text-decoration: underline; }
   h1 { color: #f0f6fc; border-bottom: 1px solid #30363d; padding-bottom: 12px; }
-  h2 { color: #f0f6fc; margin-top: 0; }
+  h2 { color: #f0f6fc; margin: 0; }
   section { 
     border: 1px solid #30363d; 
     padding: 20px; 
@@ -28,33 +28,49 @@
   }
   ul { padding-left: 20px; }
   li { margin: 6px 0; }
-  .imgs {
-    display: flex;
-    gap: 12px;
-    margin: 12px 0;
-    flex-wrap: wrap;
+  .app-header { 
+    display: flex; 
+    align-items: center; 
+    gap: 14px; 
+    margin-bottom: 12px; 
   }
-  .imgs img {
-    max-width: 48%;
-    border-radius: 6px;
+  .app-icon { 
+    width: 52px; 
+    height: 52px; 
+    border-radius: 10px; 
     border: 1px solid #30363d;
+    object-fit: cover;
   }
-  .btn {
-    display: inline-block;
-    background: #238636;
-    color: #fff;
-    padding: 8px 16px;
-    border-radius: 6px;
-    margin-right: 8px;
-    margin-top: 8px;
-    font-size: 14px;
+  .imgs { 
+    display: flex; 
+    gap: 12px; 
+    margin: 14px 0; 
+    flex-wrap: wrap; 
+  }
+  .imgs img { 
+    max-width: 48%; 
+    border-radius: 6px; 
+    border: 1px solid #30363d; 
+  }
+  .btn { 
+    display: inline-block; 
+    background: #238636; 
+    color: #fff; 
+    padding: 8px 16px; 
+    border-radius: 6px; 
+    margin-right: 8px; 
+    margin-top: 8px; 
+    font-size: 14px; 
   }
   .btn:hover { background: #2ea043; text-decoration: none; }
-  .btn-secondary {
-    background: #30363d;
-  }
+  .btn-secondary { background: #30363d; }
   .btn-secondary:hover { background: #3f4750; }
-  footer { text-align: center; margin-top: 40px; color: #8b949e; font-size: 12px; }
+  footer { 
+    text-align: center; 
+    margin-top: 40px; 
+    color: #8b949e; 
+    font-size: 12px; 
+  }
 </style>
 </head>
 <body>
@@ -63,7 +79,10 @@
 <p>Utilidades ligeras en Rust para Linux y Windows.</p>
 
 <section>
-  <h2>📝 Classic Notes</h2>
+  <div class="app-header">
+    <img class="app-icon" src="classicnotes.png" alt="Icono Classic Notes">
+    <h2>Classic Notes</h2>
+  </div>
   <p>Aplicación de notas privadas con cifrado de extremo a extremo y sincronización en la nube configurable directamente desde la interfaz.</p>
   <ul>
     <li>Cifrado local con contraseña maestra antes de subir</li>
@@ -72,15 +91,18 @@
     <li>Interfaz limpia con tipografía monoespaciada</li>
   </ul>
   <div class="imgs">
-    <img src="classicnotes1.png" alt="Classic Notes 1">
-    <img src="classicnotes2.png" alt="Classic Notes 2">
+    <img src="classicnotes1.png" alt="Classic Notes captura 1">
+    <img src="classicnotes2.png" alt="Classic Notes captura 2">
   </div>
   <a class="btn" href="https://github.com/marcelo4768/ClassicNotes/releases" target="_blank">Descargar</a>
   <a class="btn btn-secondary" href="https://github.com/marcelo4768/ClassicNotes" target="_blank">Código</a>
 </section>
 
 <section>
-  <h2>💬 IRClassic</h2>
+  <div class="app-header">
+    <img class="app-icon" src="irclassic.png" alt="Icono IRClassic">
+    <h2>IRClassic</h2>
+  </div>
   <p>Cliente IRC moderno inspirado en los clientes clásicos, con controles de ventana integrados, barra lateral personalizable y consola minimalista.</p>
   <ul>
     <li>Barra lateral y paneles configurables (izquierda, derecha o abajo)</li>
@@ -89,19 +111,22 @@
     <li>Multiplataforma: Linux y Windows</li>
   </ul>
   <div class="imgs">
-    <img src="irclassic1.png" alt="IRClassic 1">
-    <img src="irclassic2.png" alt="IRClassic 2">
+    <img src="irclassic1.png" alt="IRClassic captura 1">
+    <img src="irclassic2.png" alt="IRClassic captura 2">
   </div>
   <a class="btn" href="https://github.com/marcelo4768/IRClassic/releases" target="_blank">Descargar</a>
   <a class="btn btn-secondary" href="https://github.com/marcelo4768/IRClassic" target="_blank">Código</a>
 </section>
 
 <section>
-  <h2>🌐 Traductor</h2>
+  <div class="app-header">
+    <img class="app-icon" src="Traductor.png" alt="Icono Traductor">
+    <h2>Traductor</h2>
+  </div>
   <p>Herramienta de traducción rápida de escritorio.</p>
   <div class="imgs">
-    <img src="Traductor1.png" alt="Traductor 1">
-    <img src="Traductor2.png" alt="Traductor 2">
+    <img src="Traductor1.png" alt="Traductor captura 1">
+    <img src="Traductor2.png" alt="Traductor captura 2">
   </div>
   <a class="btn" href="https://github.com/marcelo4768/Traductor/releases" target="_blank">Descargar</a>
   <a class="btn btn-secondary" href="https://github.com/marcelo4768/Traductor" target="_blank">Código</a>

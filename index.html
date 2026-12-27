@@ -1,46 +1,90 @@
 <!doctype html>
 <html lang="es">
+<head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marcelo — Apps</title>
 <style>
-  body { background: #0d1117; color: #c9d1d9; font-family: monospace; max-width: 820px; margin: 40px auto; padding: 0 16px; }
-  a { color: #58a6ff; }
-  img { max-width: 48%; border-radius: 6px; }
-  section { border: 1px solid #30363d; padding: 16px; margin: 16px 0; border-radius: 8px; }
+  * { box-sizing: border-box; }
+  body { 
+    background: #0d1117; 
+    color: #c9d1d9; 
+    font-family: 'Courier New', monospace; 
+    max-width: 820px; 
+    margin: 40px auto; 
+    padding: 0 16px; 
+    line-height: 1.6;
+  }
+  a { color: #58a6ff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { color: #f0f6fc; border-bottom: 1px solid #30363d; padding-bottom: 12px; }
+  h2 { color: #f0f6fc; margin-top: 0; }
+  section { 
+    border: 1px solid #30363d; 
+    padding: 20px; 
+    margin: 20px 0; 
+    border-radius: 8px; 
+    background: #161b22;
+  }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  .btn {
+    display: inline-block;
+    background: #238636;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin-right: 8px;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .btn:hover { background: #2ea043; text-decoration: none; }
+  .btn-secondary {
+    background: #30363d;
+  }
+  .btn-secondary:hover { background: #3f4750; }
+  footer { text-align: center; margin-top: 40px; color: #8b949e; font-size: 12px; }
 </style>
+</head>
+<body>
 
 <h1>Apps de @marcelo4768</h1>
 <p>Utilidades ligeras en Rust para Linux y Windows.</p>
 
 <section>
-  <h2>Classic Notes</h2>
-  <p>Bloc de notas cifrado con sincronización S3/R2.</p>
-  <img src="https://marcelo4768.github.io/ClassicNotes/1.png" alt="Classic Notes 1">
-  <img src="https://marcelo4768.github.io/ClassicNotes/2.png" alt="Classic Notes 2">
-  <p>
-    <a href="https://github.com/marcelo4768/ClassicNotes/releases">Descargar</a> · 
-    <a href="https://github.com/marcelo4768/ClassicNotes">Código</a>
-  </p>
+  <h2>📝 Classic Notes</h2>
+  <p>Aplicación de notas privadas con cifrado de extremo a extremo y sincronización en la nube configurable directamente desde la interfaz.</p>
+  <ul>
+    <li>Cifrado local con contraseña maestra antes de subir</li>
+    <li>Sincronización con Cloudflare R2 y almacenamiento S3</li>
+    <li>Búsqueda instantánea, notas fijadas y papelera</li>
+    <li>Interfaz limpia con tipografía monoespaciada</li>
+  </ul>
+  <a class="btn" href="https://github.com/marcelo4768/ClassicNotes/releases" target="_blank">Descargar</a>
+  <a class="btn btn-secondary" href="https://github.com/marcelo4768/ClassicNotes" target="_blank">Código</a>
 </section>
 
 <section>
-  <h2>IRClassic</h2>
-  <p>Cliente IRC con paneles configurables.</p>
-  <img src="https://marcelo4768.github.io/IRClassic/1.png" alt="IRClassic 1">
-  <img src="https://marcelo4768.github.io/IRClassic/2.png" alt="IRClassic 2">
-  <p>
-    <a href="https://github.com/marcelo4768/IRClassic/releases">Descargar</a> · 
-    <a href="https://github.com/marcelo4768/IRClassic">Código</a>
-  </p>
+  <h2>💬 IRClassic</h2>
+  <p>Cliente IRC moderno inspirado en los clientes clásicos, con controles de ventana integrados, barra lateral personalizable y consola minimalista.</p>
+  <ul>
+    <li>Barra lateral y paneles configurables (izquierda, derecha o abajo)</li>
+    <li>Controles de ventana simétricos y temas de consola</li>
+    <li>Búsqueda rápida en lista de usuarios y canales</li>
+    <li>Multiplataforma: Linux y Windows</li>
+  </ul>
+  <a class="btn" href="https://github.com/marcelo4768/IRClassic/releases" target="_blank">Descargar</a>
+  <a class="btn btn-secondary" href="https://github.com/marcelo4768/IRClassic" target="_blank">Código</a>
 </section>
 
 <section>
-  <h2>Traductor</h2>
+  <h2>🌐 Traductor</h2>
   <p>Herramienta de traducción rápida de escritorio.</p>
-  <p>
-    <a href="https://github.com/marcelo4768/Traductor/releases">Descargar</a> · 
-    <a href="https://github.com/marcelo4768/Traductor">Código</a>
-  </p>
+  <a class="btn" href="https://github.com/marcelo4768/Traductor/releases" target="_blank">Descargar</a>
+  <a class="btn btn-secondary" href="https://github.com/marcelo4768/Traductor" target="_blank">Código</a>
 </section>
 
+<footer>© 2026 Marcelo — Hecho con Rust 🦀</footer>
+
+</body>
 </html>
